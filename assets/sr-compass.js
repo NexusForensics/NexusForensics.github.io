@@ -12,20 +12,18 @@
   const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // The app's own Seen Evidence sonar (assets/sounds/evidence-sonar.mp3, copied from the app) plays as the needle starts spinning,
-  // at the app's volume and, like the app, never twice within 2.5 s (2026-11-14). Browsers only allow sound after the visitor has
-  // clicked or tapped the page, so before that the spin stays silent.
+  // at the app's volume. It plays ONCE per visit (2026-11-22: "every time an animation finishes playing there is the chime, only load it
+  // once"): the file is fetched when the first spin needs it, and no later spin plays it again. Browsers only allow sound after the
+  // visitor has clicked or tapped the page; a spin before that stays silent and does not use up the one play.
   const SOUND_URL = document.currentScript ? new URL('sounds/evidence-sonar.mp3', document.currentScript.src).href : null;
   let sonar = null;
-  let lastSonarAt = 0;
+  let sonarPlayed = false;
   const playSonar = () => {
-    if (!SOUND_URL) return;
-    const now = Date.now();
-    if (now - lastSonarAt < 2500) return;
-    lastSonarAt = now;
+    if (!SOUND_URL || sonarPlayed) return;
+    sonarPlayed = true;
     if (!sonar) { sonar = new Audio(SOUND_URL); sonar.volume = 0.55; }
-    const s = sonar.cloneNode();
-    s.volume = sonar.volume;
-    s.play().catch(() => {});
+    sonar.currentTime = 0;
+    sonar.play().catch(() => { sonarPlayed = false; });
   };
 
   let spinTimer = null;
