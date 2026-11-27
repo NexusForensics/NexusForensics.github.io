@@ -8,6 +8,7 @@
 <dialog class="notify-dialog" data-notify-dialog aria-labelledby="notify-title">
   <form method="dialog" class="notify-form" data-notify-form novalidate>
     <h2 id="notify-title">Not yet available</h2>
+    <p class="notify-when">Nexus Social Recon for Mac is available from Q1 2027.</p>
     <p class="notify-lead">Sign up to our e-mail list to be notified when Nexus Social Recon is released and when new products are released.</p>
     <p class="notify-interest" data-notify-interest hidden><span>Interested in:</span> <b data-notify-tier-name></b></p>
     <label class="notify-field"><span>Name</span><input type="text" name="name" autocomplete="name" maxlength="120" required /></label>

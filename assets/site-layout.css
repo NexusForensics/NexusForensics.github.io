@@ -1307,6 +1307,9 @@ footer.v2-footer a:hover { color: var(--v2-gold); }
 .notify-form { display: grid; gap: 12px; padding: 24px; }
 .notify-form h2 { margin: 0; font-size: 1.35rem; color: var(--v2-navy); }
 .notify-lead { margin: 0; color: var(--v2-body); line-height: 1.5; }
+.notify-when { margin: 0; font-weight: 700; color: var(--v2-navy); }
+/* When it goes on sale, above the tier cards (2026-11-26: the overview sheet and the site now both name the Mac version and Q1 2027). */
+.availability-note { margin: 0 0 22px; padding: 12px 16px; border-left: 4px solid #f0c44f; background: #fff8e1; color: #1f2a44; border-radius: 6px; line-height: 1.5; font-weight: 600; }
 .notify-field { display: grid; gap: 4px; font-size: .85rem; font-weight: 600; color: var(--v2-navy); }
 .notify-field input { height: 42px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 10px; font: inherit; font-weight: 400; color: var(--v2-ink); background: #ffffff; }
 .notify-field input:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
