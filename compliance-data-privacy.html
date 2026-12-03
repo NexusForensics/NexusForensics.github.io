@@ -42,7 +42,7 @@
         <h1>Local-first evidence software designed to reduce data exposure.</h1>
       </div>
       <div class="v2-hero-band">
-        <p class="hero-lede">Nexus Social Recon is built around a local-first deployment model and investigator-directed capture. It preserves what the investigator sees and selects, and it is upfront about how: screen capture first, with page structure and the original media files used to make the record complete and verifiable.</p>
+        <p class="hero-lede">Nexus Social Recon is built around a local-first deployment model and investigator-directed capture. It preserves what the investigator sees and selects, and it is upfront about how: by default it reads the data the page serves (DOM capture) and downloads the original files directly, with a screen capture kept as a backup.</p>
         <div class="hero-actions">
         <a class="button primary" href="#framework">View framework</a>
         <a class="button line" href="#how-capture-works">How capture works</a>
@@ -110,7 +110,7 @@
           <article class="feature-card">
             <div class="accent-bar"></div>
             <h3>Investigator-visible capture</h3>
-            <p>The software preserves what the investigator sees and selects: on-screen content, the files the page serves for it, or a selected local file. It is not designed to defeat logins, privacy settings, or other access controls.</p>
+            <p>The software preserves what the investigator sees and selects: the original files the page serves for that content, with a screen capture as a backup, or a selected local file. It is not designed to defeat logins, privacy settings, or other access controls.</p>
           </article>
         </div>
       </div>
@@ -183,8 +183,8 @@
         <div class="compliance-grid">
           <article class="feature-card">
             <div class="accent-bar"></div>
-            <h3>Screen first</h3>
-            <p>Screenshots and recordings of the page as the investigator sees it are the core of every capture.</p>
+            <h3>DOM capture by default</h3>
+            <p>Nexus reads the data the page serves (its DOM) to find the original photo or video behind what is on screen, and downloads that exact file. For YouTube it uses yt-dlp to download the exact video being served. Every file is hashed and tied to its source URL.</p>
           </article>
           <article class="feature-card">
             <div class="accent-bar"></div>
@@ -193,8 +193,8 @@
           </article>
           <article class="feature-card">
             <div class="accent-bar"></div>
-            <h3>Original media as served</h3>
-            <p>Where the platform serves the original photo or video for what is on screen, Nexus downloads that exact file instead of settling for a screen grab. For YouTube it uses yt-dlp to download the exact video being served. Every file is hashed and tied to its source URL.</p>
+            <h3>Screen capture as backup</h3>
+            <p>A screenshot of the page as the investigator saw it is kept with each capture. If the original cannot be downloaded, or on a platform without DOM capture, the picture is cropped from the screen or the video is recorded in real time (1x). If Nexus Forensics turns DOM capture off for a platform, for example after a request from that platform, the app shows a warning.</p>
           </article>
           <article class="feature-card">
             <div class="accent-bar"></div>
@@ -223,7 +223,7 @@
             <tbody>
               <tr>
                 <td>Visible evidence preservation</td>
-                <td>Investigators preserve what is visible on screen through screenshots, selected-region capture, and visible playback recording.</td>
+                <td>Investigators preserve what they see on screen. By default Nexus downloads the original files the page serves (DOM capture) and keeps a screenshot as a backup; when an original cannot be downloaded, the picture is cropped from the screen or the video is recorded in real time (1x). Selected-region capture is also available.</td>
               </tr>
               <tr>
                 <td>Methods stated</td>
@@ -515,7 +515,7 @@
     </div>
     <div class="v2-footer-bar">© 2026 Nexus Forensics Inc. All rights reserved.</div>
   </footer>
-  <script src="assets/site-language.js?v=20261119-02" defer></script>
+  <script src="assets/site-language.js?v=20261203-01" defer></script>
   <script src="assets/site-lightbox.js?v=20261114-02" defer></script>
 </body>
 </html>
