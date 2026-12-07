@@ -1262,7 +1262,7 @@
     "Case management": "Gestion de dossiers",
     "Local case workspaces with agency and investigator context, bookmarks, notes, and audit logging.": "Espaces de dossier locaux avec contexte de l’organisme et de l’enquêteur, signets, notes et journal d’audit.",
     "Availability:": "Disponibilité :",
-    "Some capabilities, such as OCR and Facial Match / Objects recognition, depend on licence tier or add-on modules. See pricing below.": "Certaines fonctions, comme la ROC et la comparaison faciale / reconnaissance d’objets, dépendent du niveau de licence ou des modules complémentaires. Voir les tarifs ci-dessous.",
+    "Some capabilities, such as OCR and Facial Match / Objects recognition, depend on licence tier. See pricing below.": "Certaines fonctions, comme la ROC et la comparaison faciale / reconnaissance d’objets, dépendent du niveau de licence. Voir les tarifs ci-dessous.",
     "The same method applies on every platform module, so a case reads the same no matter where the evidence came from.": "La même méthode s’applique à chaque module de plateforme : un dossier se lit de la même façon, peu importe la provenance de la preuve.",
     "Evidence reports a reviewer can follow.": "Des rapports de preuve qu’un réviseur peut suivre.",
     "Nexus builds structured HTML reports from the investigator's preserved material. Every item links back to its source, its local file, and its hash.": "Nexus produit des rapports HTML structurés à partir du matériel préservé par l’enquêteur. Chaque élément renvoie à sa source, à son fichier local et à son hachage.",
@@ -1418,7 +1418,7 @@
     "Case management": "Gestión de casos",
     "Local case workspaces with agency and investigator context, bookmarks, notes, and audit logging.": "Espacios de caso locales con contexto de la agencia y del investigador, marcadores, notas y registro de auditoría.",
     "Availability:": "Disponibilidad:",
-    "Some capabilities, such as OCR and Facial Match / Objects recognition, depend on licence tier or add-on modules. See pricing below.": "Algunas funciones, como el OCR y la coincidencia facial / el reconocimiento de objetos, dependen del nivel de licencia o de los módulos adicionales. Vea los precios más abajo.",
+    "Some capabilities, such as OCR and Facial Match / Objects recognition, depend on licence tier. See pricing below.": "Algunas funciones, como el OCR y la coincidencia facial / el reconocimiento de objetos, dependen del nivel de licencia o de los módulos adicionales. Vea los precios más abajo.",
     "The same method applies on every platform module, so a case reads the same no matter where the evidence came from.": "El mismo método se aplica en cada módulo de plataforma, de modo que un caso se lee igual sin importar de dónde proviene la evidencia.",
     "Evidence reports a reviewer can follow.": "Informes de evidencia que un revisor puede seguir.",
     "Nexus builds structured HTML reports from the investigator's preserved material. Every item links back to its source, its local file, and its hash.": "Nexus genera informes HTML estructurados a partir del material preservado por el investigador. Cada elemento enlaza con su fuente, su archivo local y su hash.",
@@ -1655,6 +1655,40 @@
   }
 };
   Object.entries(pricingStrings).forEach(([lang, values]) => {
+    Object.assign(t[lang], values);
+  });
+
+  const pricing2026Dec = {
+    fr: {
+      "Introductory launch pricing: these prices are for new customers while Nexus Social Recon launches, for a limited time only.": "Prix de lancement : ces prix s’adressent aux nouveaux clients pendant le lancement de Nexus Social Recon, pour une durée limitée seulement.",
+      "Upgrade to Pro for OCR, Facial Match and Object Match": "Passez à Pro pour l’OCR, la Comparaison faciale et la Comparaison d’objets",
+      "Everything in Core, plus OCR, Facial Match and Object Match included": "Tout ce qu’offre Core, avec l’OCR, la Comparaison faciale et la Comparaison d’objets incluses",
+      "Team index available as an add-on": "Index d’équipe offert en option",
+      "Team index included": "Index d’équipe inclus",
+      "Team index": "Index d’équipe",
+      "From $40,000": "À partir de 40 000 $",
+      "CAD / year for 5 licences ($8,000 / seat)": "CAD / année pour 5 licences (8 000 $ / utilisateur)",
+      "Additional licences $7,400 CAD / seat / year": "Licences supplémentaires : 7 400 $ CAD / utilisateur / année",
+      "$499 CAD / seat / year": "499 $ CAD / utilisateur / année",
+      "$5,000 CAD / agency / year": "5 000 $ CAD / organisme / année",
+      "Enterprise (included in Enterprise Atlas)": "Enterprise (inclus dans Enterprise Atlas)"
+    },
+    es: {
+      "Introductory launch pricing: these prices are for new customers while Nexus Social Recon launches, for a limited time only.": "Precios de lanzamiento: estos precios son para nuevos clientes durante el lanzamiento de Nexus Social Recon, solo por tiempo limitado.",
+      "Upgrade to Pro for OCR, Facial Match and Object Match": "Pase a Pro para OCR, Facial Match y Object Match",
+      "Everything in Core, plus OCR, Facial Match and Object Match included": "Todo lo de Core, con OCR, Facial Match y Object Match incluidos",
+      "Team index available as an add-on": "Índice de equipo disponible como complemento",
+      "Team index included": "Índice de equipo incluido",
+      "Team index": "Índice de equipo",
+      "From $40,000": "Desde $40,000",
+      "CAD / year for 5 licences ($8,000 / seat)": "CAD / año por 5 licencias ($8,000 / puesto)",
+      "Additional licences $7,400 CAD / seat / year": "Licencias adicionales: $7,400 CAD / puesto / año",
+      "$499 CAD / seat / year": "$499 CAD / puesto / año",
+      "$5,000 CAD / agency / year": "$5,000 CAD / agencia / año",
+      "Enterprise (included in Enterprise Atlas)": "Enterprise (incluido en Enterprise Atlas)"
+    }
+  };
+  Object.entries(pricing2026Dec).forEach(([lang, values]) => {
     Object.assign(t[lang], values);
   });
 
@@ -2451,7 +2485,7 @@
       "OCR, Facial Match and Object Match included": "OCR, Comparaison faciale et Comparaison d’objets incluses",
       "Facial Match": "Comparaison faciale",
       "Object Match": "Comparaison d’objets",
-      "Some capabilities, such as OCR, Facial Match and Object Match, depend on licence tier or add-on modules. See pricing below.": "Certaines fonctionnalités, comme l’OCR, Comparaison faciale et Comparaison d’objets, dépendent du niveau de licence ou des modules complémentaires. Voir les prix ci-dessous.",
+      "Some capabilities, such as OCR, Facial Match and Object Match, depend on licence tier. See pricing below.": "Certaines fonctionnalités, comme l’OCR, Comparaison faciale et Comparaison d’objets, dépendent du niveau de licence. Voir les prix ci-dessous.",
       "Marketplace, Kijiji and LeoList are not part of any tier; each is an extra platform module.": "Marketplace, Kijiji et LeoList ne font partie d’aucun niveau; chacun est un module de plateforme supplémentaire.",
       "Visible capture, source links, hashes, comments, local cases, and structured reports on Facebook, Instagram and TikTok.": "Capture visible, liens sources, empreintes, commentaires, dossiers locaux et rapports structurés sur Facebook, Instagram et TikTok.",
       "Core plus YouTube and Reddit, OCR, keyword search, User Index, exact saved-account and URL lookup, and live Seen Evidence status.": "Core plus YouTube et Reddit, OCR, recherche par mots-clés, Index utilisateur, recherche exacte de comptes et d’URL enregistrés, et état Seen Evidence en direct.",
@@ -2507,13 +2541,13 @@
       "Licence key, email, investigator name, a random device ID, and which platform modules are unlocked. No case data.": "Clé de licence, courriel, nom de l’enquêteur, identifiant d’appareil aléatoire et modules de plateforme déverrouillés. Aucune donnée de dossier.",
       "The software contacts a small number of services: our licence server (licence key, email, investigator name and a random device ID), a version check against our update storage on Amazon S3 in Canada, the Nexus support desk when the investigator sends a problem report, and, only if the investigator allows lookups for a case, OpenStreetMap for the place phrases they choose. None of these receives case files. Our Compliance page lists them in full.": "Le logiciel contacte un petit nombre de services : notre serveur de licences (clé de licence, courriel, nom de l’enquêteur et identifiant d’appareil aléatoire), une vérification de version auprès de notre stockage de mises à jour sur Amazon S3 au Canada, l’assistance Nexus lorsque l’enquêteur envoie un rapport de problème et, seulement si l’enquêteur autorise les recherches pour un dossier, OpenStreetMap pour les expressions de lieu qu’il choisit. Aucun ne reçoit de fichiers de dossier. Notre page Conformité les énumère en détail.",
       "Local encrypted index across your own cases: Seen Evidence and the person index": "Index local chiffré de vos propres dossiers : Seen Evidence et index de la personne",
-      "Some capabilities, such as OCR, Facial Match and Object Match, depend on licence tier or add-on modules. See pricing below. Seen Evidence and the cross-case index start at Pro.": "Certaines fonctionnalités, comme l’OCR, Comparaison faciale et Comparaison d’objets, dépendent du niveau de licence ou des modules complémentaires. Voir les prix ci-dessous. Seen Evidence et l’index entre dossiers commencent à Pro.",
+      "Some capabilities, such as OCR, Facial Match and Object Match, depend on licence tier. See pricing below. Seen Evidence and the cross-case index start at Pro.": "Certaines fonctionnalités, comme l’OCR, Comparaison faciale et Comparaison d’objets, dépendent du niveau de licence. Voir les prix ci-dessous. Seen Evidence et l’index entre dossiers commencent à Pro.",
       "Core plus YouTube and Reddit, OCR, keyword search, User Index, live Seen Evidence status, and the local encrypted index across your own cases.": "Core plus YouTube et Reddit, OCR, recherche par mots-clés, Index utilisateur, état Seen Evidence en direct et index local chiffré de vos propres dossiers.",
       "Searchable captured text, prior-capture alerts across your own cases, and enriched reports.": "Texte capturé consultable, alertes de capture antérieure dans vos propres dossiers et rapports enrichis.",
       "Pro plus Facial Match, Object Match, Case Visual Index, targets, and ten platform modules.": "Pro plus Comparaison faciale, Comparaison d’objets, Index visuel de dossier, cibles et dix modules de plateforme.",
       "Explainable visual matches from Facial Match and Object Match, and case target alerts.": "Correspondances visuelles explicables de la Comparaison faciale et de la Comparaison d’objets, et alertes de cibles de dossier.",
       "Agencies and investigators who need visual matching and the full platform set.": "Organismes et enquêteurs qui ont besoin de la correspondance visuelle et de toutes les plateformes.",
-      "Core plus YouTube and Reddit, OCR, keyword search across your cases, User Index, live Seen Evidence status, the local encrypted index across your own cases, friends and followers comparison across cases, and case targets (Facial Match and Object Match are add-ons).": "Core plus YouTube et Reddit, OCR, recherche par mots-clés dans vos dossiers, Index utilisateur, état Seen Evidence en direct, index local chiffré de vos propres dossiers, comparaison des amis et abonnés entre dossiers et cibles de dossier (Comparaison faciale et Comparaison d’objets sont en option).",
+      "Core plus YouTube and Reddit, OCR, keyword search across your cases, User Index, live Seen Evidence status, the local encrypted index across your own cases, friends and followers comparison across cases, and case targets (Facial Match and Object Match included).": "Core plus YouTube et Reddit, OCR, recherche par mots-clés dans vos dossiers, Index utilisateur, état Seen Evidence en direct, index local chiffré de vos propres dossiers, comparaison des amis et abonnés entre dossiers et cibles de dossier (Comparaison faciale et Comparaison d’objets incluses).",
       "Pro plus Facial Match, Object Match, Case Visual Index, and ten platform modules.": "Pro plus Comparaison faciale, Comparaison d’objets, Index visuel de dossier et dix modules de plateforme.",
       "Explainable visual matches from Facial Match and Object Match.": "Correspondances visuelles explicables de la Comparaison faciale et de la Comparaison d’objets.",
       "Friends and followers comparison across cases, and case targets": "Comparaison des amis et abonnés entre dossiers, et cibles de dossier"
@@ -2653,7 +2687,7 @@
       "OCR, Facial Match and Object Match included": "OCR, Facial Match y Object Match incluidos",
       "Facial Match": "Facial Match",
       "Object Match": "Object Match",
-      "Some capabilities, such as OCR, Facial Match and Object Match, depend on licence tier or add-on modules. See pricing below.": "Algunas funciones, como OCR, Facial Match y Object Match, dependen del nivel de licencia o de los módulos complementarios. Consulte los precios más abajo.",
+      "Some capabilities, such as OCR, Facial Match and Object Match, depend on licence tier. See pricing below.": "Algunas funciones, como OCR, Facial Match y Object Match, dependen del nivel de licencia. Consulte los precios más abajo.",
       "Marketplace, Kijiji and LeoList are not part of any tier; each is an extra platform module.": "Marketplace, Kijiji y LeoList no forman parte de ningún nivel; cada uno es un módulo de plataforma adicional.",
       "Visible capture, source links, hashes, comments, local cases, and structured reports on Facebook, Instagram and TikTok.": "Captura visible, enlaces de origen, hashes, comentarios, casos locales e informes estructurados en Facebook, Instagram y TikTok.",
       "Core plus YouTube and Reddit, OCR, keyword search, User Index, exact saved-account and URL lookup, and live Seen Evidence status.": "Core más YouTube y Reddit, OCR, búsqueda por palabras clave, Índice de usuario, búsqueda exacta de cuentas y URL guardadas, y estado de Seen Evidence en vivo.",
@@ -2709,13 +2743,13 @@
       "Licence key, email, investigator name, a random device ID, and which platform modules are unlocked. No case data.": "Clave de licencia, correo electrónico, nombre del investigador, un identificador de dispositivo aleatorio y los módulos de plataforma desbloqueados. Sin datos de casos.",
       "The software contacts a small number of services: our licence server (licence key, email, investigator name and a random device ID), a version check against our update storage on Amazon S3 in Canada, the Nexus support desk when the investigator sends a problem report, and, only if the investigator allows lookups for a case, OpenStreetMap for the place phrases they choose. None of these receives case files. Our Compliance page lists them in full.": "El software se conecta con un pequeño número de servicios: nuestro servidor de licencias (clave de licencia, correo electrónico, nombre del investigador y un identificador de dispositivo aleatorio), una comprobación de versión en nuestro almacenamiento de actualizaciones en Amazon S3 en Canadá, el soporte de Nexus cuando el investigador envía un informe de problema y, solo si el investigador permite las búsquedas en un caso, OpenStreetMap para las frases de lugar que elija. Ninguno recibe archivos de casos. Nuestra página de Cumplimiento los enumera en detalle.",
       "Local encrypted index across your own cases: Seen Evidence and the person index": "Índice local cifrado de sus propios casos: Seen Evidence e índice de la persona",
-      "Some capabilities, such as OCR, Facial Match and Object Match, depend on licence tier or add-on modules. See pricing below. Seen Evidence and the cross-case index start at Pro.": "Algunas funciones, como OCR, Facial Match y Object Match, dependen del nivel de licencia o de los módulos complementarios. Consulte los precios más abajo. Seen Evidence y el índice entre casos empiezan en Pro.",
+      "Some capabilities, such as OCR, Facial Match and Object Match, depend on licence tier. See pricing below. Seen Evidence and the cross-case index start at Pro.": "Algunas funciones, como OCR, Facial Match y Object Match, dependen del nivel de licencia. Consulte los precios más abajo. Seen Evidence y el índice entre casos empiezan en Pro.",
       "Core plus YouTube and Reddit, OCR, keyword search, User Index, live Seen Evidence status, and the local encrypted index across your own cases.": "Core más YouTube y Reddit, OCR, búsqueda por palabras clave, Índice de usuario, estado de Seen Evidence en vivo e índice local cifrado de sus propios casos.",
       "Searchable captured text, prior-capture alerts across your own cases, and enriched reports.": "Texto capturado con búsqueda, alertas de captura previa en sus propios casos e informes enriquecidos.",
       "Pro plus Facial Match, Object Match, Case Visual Index, targets, and ten platform modules.": "Pro más Facial Match, Object Match, Índice visual de caso, objetivos y diez módulos de plataforma.",
       "Explainable visual matches from Facial Match and Object Match, and case target alerts.": "Coincidencias visuales explicables de Facial Match y Object Match, y alertas de objetivos del caso.",
       "Agencies and investigators who need visual matching and the full platform set.": "Agencias e investigadores que necesitan coincidencia visual y el conjunto completo de plataformas.",
-      "Core plus YouTube and Reddit, OCR, keyword search across your cases, User Index, live Seen Evidence status, the local encrypted index across your own cases, friends and followers comparison across cases, and case targets (Facial Match and Object Match are add-ons).": "Core más YouTube y Reddit, OCR, búsqueda por palabras clave en sus casos, Índice de usuario, estado de Seen Evidence en vivo, índice local cifrado de sus propios casos, comparación de amigos y seguidores entre casos y objetivos del caso (Facial Match y Object Match son complementos).",
+      "Core plus YouTube and Reddit, OCR, keyword search across your cases, User Index, live Seen Evidence status, the local encrypted index across your own cases, friends and followers comparison across cases, and case targets (Facial Match and Object Match included).": "Core más YouTube y Reddit, OCR, búsqueda por palabras clave en sus casos, Índice de usuario, estado de Seen Evidence en vivo, índice local cifrado de sus propios casos, comparación de amigos y seguidores entre casos y objetivos del caso (Facial Match y Object Match incluidos).",
       "Pro plus Facial Match, Object Match, Case Visual Index, and ten platform modules.": "Pro más Facial Match, Object Match, Índice visual de caso y diez módulos de plataforma.",
       "Explainable visual matches from Facial Match and Object Match.": "Coincidencias visuales explicables de Facial Match y Object Match.",
       "Friends and followers comparison across cases, and case targets": "Comparación de amigos y seguidores entre casos y objetivos del caso"
