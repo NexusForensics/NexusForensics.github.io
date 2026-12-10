@@ -23,7 +23,7 @@
   }
   .wrap { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
   .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
-  .brand img { display: block; width: 44px; height: 44px; }
+  .corner-logo { position: absolute; top: 24px; left: 28px; width: 108px; height: 108px; }
   .brand span { font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: 14px; color: var(--text); }
   h1 { font-size: 30px; margin: 8px 0 8px; }
   .intro { color: var(--muted); margin: 0 0 32px; }
@@ -50,11 +50,15 @@
   @media (max-width: 560px) {
     .doc { flex-direction: column; align-items: flex-start; }
   }
+  @media (max-width: 900px) {
+    .corner-logo { position: static; display: block; width: 64px; height: 64px; margin: 16px 16px -24px; }
+  }
 </style>
 </head>
 <body>
+<img class="corner-logo" src="../assets/nexus-forensics-compass-mark.png" alt="Nexus Forensics" width="108" height="108">
 <main class="wrap">
-  <div class="brand"><img src="../assets/nexus-forensics-compass-mark.png" alt="" width="44" height="44"><span>Nexus Forensics</span></div>
+  <div class="brand"><span>Nexus Forensics</span></div>
   <h1>Nexus Social Recon — Documents</h1>
   <p class="intro">Thank you for your interest in Nexus Social Recon. The documents below were shared with you directly. Please don't redistribute this link outside your organization.</p>
 
